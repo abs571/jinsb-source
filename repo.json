@@ -1,18 +1,7 @@
 {
  "name": "波的插件源",
- "description": "ClearDock、LabelFade、NoPageDots、AppData（ZYN 重写版）、Lunajin、BatteryBuddy、Atria Lite 七个 JS 插件。",
+ "description": "ClearDock、LabelFade、NoPageDots、Lunajin、BatteryBuddy、Atria Lite 六个 JS 插件。",
  "packages": [
-  {
-   "id": "com.nightvibes33.appdata",
-   "name": "AppData",
-   "version": "1.1.1",
-   "author": "ZYN",
-   "description": "iOS 27 Liquid Glass edition of Fouad Raheb's AppData — floating UIGlassEffect sheet (no blur) with Manage actions (Update Badge, Clear Caches, Clear App Data, Reset Permissions, Offload App), More Info (versions, URL schemes, entitlements), Containers, and App Groups.",
-   "section": "Utilities",
-   "file": "packages/com.nightvibes33.appdata-1.1.1.json",
-   "sha256": "ad09416fa110e4ca778763a5d2206e3ebfeee86724d73b7c5a127c6216eba607",
-   "icon": "icons/com.nightvibes33.appdata.png"
-  },
   {
    "id": "com.skylo.atrialite",
    "name": "Atria Lite",
