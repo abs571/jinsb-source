@@ -1,6 +1,6 @@
 {
  "name": "波的插件源",
- "description": "ClearDock、LabelFade、NoPageDots、AppData（ZYN 重写版）四个 JS 插件。",
+ "description": "ClearDock、LabelFade、NoPageDots、AppData（ZYN 重写版）、Lunajin、BatteryBuddy、Atria Lite 七个 JS 插件。",
  "packages": [
   {
    "id": "com.nightvibes33.appdata",
@@ -12,6 +12,26 @@
    "file": "packages/com.nightvibes33.appdata-1.1.1.json",
    "sha256": "ad09416fa110e4ca778763a5d2206e3ebfeee86724d73b7c5a127c6216eba607",
    "icon": "icons/com.nightvibes33.appdata.png"
+  },
+  {
+   "id": "com.skylo.atrialite",
+   "name": "Atria Lite",
+   "version": "0.4",
+   "author": "Skylo",
+   "description": "Home Screen layout without the lag: columns, rows, icon size, margins, dock, labels and a greeting with the weather. Inspired by Atria by ren7995.",
+   "section": "Home Screen",
+   "file": "packages/com.skylo.atrialite-0.4.json",
+   "sha256": "51c13af268a32c3846c34c26ed82a9dc0790e398c026ff79844db1f0c809ff58"
+  },
+  {
+   "id": "com.skylo.batterybuddy",
+   "name": "BatteryBuddy",
+   "version": "0.2",
+   "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo",
+   "description": "Battery indicator, but cute: a face in the battery that is happy, neutral or sad, and a plug while it charges.",
+   "section": "Status Bar",
+   "file": "packages/com.skylo.batterybuddy-0.2.json",
+   "sha256": "19adf1dad8a5fa20ef598cea81ce5ff83c1a67a808560336bd75793eb3d598ac"
   },
   {
    "id": "com.34306.cleardock",
@@ -34,6 +54,16 @@
    "file": "packages/com.34306.labelfade-1.0.json",
    "sha256": "ff2df22d933bb92fa9fa4644ffdf56953b72816ee51323dc6f6b62868ebefce1",
    "icon": "icons/com.34306.labelfade.png"
+  },
+  {
+   "id": "com.skylo.lunajin",
+   "name": "Lunajin",
+   "version": "0.2",
+   "author": "Skylo",
+   "description": "A compact Lock Screen clock: the date, the time and the battery in three lines.",
+   "section": "Lock Screen",
+   "file": "packages/com.skylo.lunajin-0.2.json",
+   "sha256": "7c2a81738fdff31c045e88f205656af13bb6b72bf09b00a31a54b83d8ba7000d"
   },
   {
    "id": "com.34306.nopagedots",
