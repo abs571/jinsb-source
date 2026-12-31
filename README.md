@@ -10,6 +10,7 @@ https://abs571.github.io/jinsb-source
 
 | 插件 | 作用 |
 | --- | --- |
+| AppData 1.1.1 | 长按图标看应用数据：清缓存、清数据、改角标、重置权限、容器与 App Groups（作者 ZYN，JS 重写自 Fouad Raheb 的 AppData） |
 | ClearDock 1.0 | 去掉浮动 Dock 背后的玻璃（iPhone Duo、iPad） |
 | LabelFade 1.0 | 淡化或隐藏主屏幕图标下的名字 |
 | NoPageDots 1.0 | 隐藏主屏幕页面小圆点 |
