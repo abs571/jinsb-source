@@ -69,12 +69,12 @@
   {
    "id": "com.abs571.fanhuadate",
    "name": "繁华日期",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "author": "Muse",
-   "description": "锁屏日期显示，照着截图做的：大时钟（小时红色，带秒）、第二行 月/日 星期 农历 距离春节天数、第三行 城市 天气 气温 ↓最低 ↑最高 电池。农历用纯 JS 表算（1900–2049），春节是 2027 年 2 月 6 日；天气走 open-meteo，不用 key。功率 iOS 取不到，不显示。",
+   "description": "锁屏日期显示，照着截图做的：大时钟（小时红色，带秒）、第二行 月/日 星期 农历 距离春节天数、第三行 城市 天气 气温 ↓最低 ↑最高 电池。农历用纯 JS 表算（1900–2049），春节是 2027 年 2 月 6 日；天气走 open-meteo，不用 key。功率 iOS 取不到，不显示。2.0.0 把内置 2nd 的状态栏两行时钟也并进来了：状态栏上面时间、下面日期，格式/字号/字重可调，不加颜色；用它就要先关掉内置的 2nd，两个不能同时开。",
    "section": "Lock Screen",
-   "file": "packages/com.abs571.fanhuadate-1.0.0.json",
-   "sha256": "7f7c9cf392c4d2a0358ca6d156e48bbddc981ed25b712e6f5e6b65759cc2253b"
+   "file": "packages/com.abs571.fanhuadate-2.0.0.json",
+   "sha256": "6e97e22c0f382045ce4fe0152774a86afaaf1f53aa9f1d7cddbe738d0155f759"
   },
   {
    "id": "com.abs571.iconisland",
