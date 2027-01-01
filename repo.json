@@ -100,13 +100,13 @@
   },
   {
    "id": "com.skylo.lunajin",
-   "name": "Lunajin",
-   "version": "0.2",
+   "name": "Lunajin · 锁屏时钟",
+   "version": "0.2.1",
    "author": "Skylo",
-   "description": "A compact Lock Screen clock: the date, the time and the battery in three lines.",
+   "description": "精简锁屏时钟：日期、时间和电池，三行显示。",
    "section": "Lock Screen",
-   "file": "packages/com.skylo.lunajin-0.2.json",
-   "sha256": "7c2a81738fdff31c045e88f205656af13bb6b72bf09b00a31a54b83d8ba7000d"
+   "file": "packages/com.skylo.lunajin-0.2.1.json",
+   "sha256": "3bbd3aab4497408214b01d7b75bb1113505ce6facbc284768c25e6c41b492616"
   },
   {
    "id": "com.34306.nopagedots",
