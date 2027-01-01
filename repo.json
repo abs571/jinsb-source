@@ -67,6 +67,17 @@
    "icon": "icons/com.abs571.clippa.png"
   },
   {
+   "id": "com.abs571.iconisland",
+   "name": "IconIsland · 图标岛",
+   "version": "2.0.0",
+   "author": "Muse",
+   "description": "图标岛合并版：IconIsland 1.0.0 里面装进了 Notisland 1.0.5 的通知代码。三种模式：图标+文字（默认，紧凑是两个图标，展开是标题+正文）、仅图标（永不展开）、仅文字（原来的通知岛）。紧凑时左图是发消息的人头像、右图是消息里的图片/表情，没有就用应用图标；点一下打开这条通知。通知代码原作者 YangJiiii；合并由 Muse 完成。",
+   "section": "System",
+   "file": "packages/com.abs571.iconisland-2.0.0.json",
+   "sha256": "fd8386f5af3b2afc8486b067c82ca1c6c10d3f8c814271819d37645a7686252a",
+   "icon": "icons/com.abs571.iconisland.png"
+  },
+  {
    "id": "com.34306.labelfade",
    "name": "LabelFade",
    "version": "1.0",
@@ -97,17 +108,6 @@
    "file": "packages/com.34306.nopagedots-1.0.json",
    "sha256": "5dfa94902137ec46532fef7896af092316ed56e10a2e843054d1312bf4a4feec",
    "icon": "icons/com.34306.nopagedots.png"
-  },
-  {
-   "id": "com.yangjiii.island",
-   "name": "Notisland · 通知岛",
-   "version": "2.0.0",
-   "author": "YangJiiii",
-   "description": "通知岛合并版：Notisland 1.0.5 与 IconIsland 1.0.0 合成一个插件。三种模式：图标+文字（默认，紧凑是两个图标，展开是标题+正文）、仅图标（永不展开）、仅文字（原来的通知岛）。紧凑时左图是发消息的人头像、右图是消息里的图片/表情，没有就用应用图标；点一下打开这条通知。原作者 YangJiiii；合并由 Muse 完成。",
-   "section": "System",
-   "file": "packages/com.yangjiii.island-2.0.0.json",
-   "sha256": "e142caf37a97c72270b8156a3479016824904fd07f1e1496dce556b0b2d34d57",
-   "icon": "icons/com.yangjiii.island.png"
   }
  ],
  "icon": "icon.png"
