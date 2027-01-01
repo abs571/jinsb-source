@@ -101,12 +101,12 @@
   {
    "id": "com.skylo.lunajin",
    "name": "Lunajin · 锁屏时钟",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "author": "Skylo",
    "description": "精简锁屏时钟：日期、时间和天气，三行显示，天气自动跟随当前位置。",
    "section": "Lock Screen",
-   "file": "packages/com.skylo.lunajin-0.3.0.json",
-   "sha256": "e230cbd241a66001a2ff27ea926bbeb898aeffc8e1da8b6af84ae8a970b493a2"
+   "file": "packages/com.skylo.lunajin-0.3.1.json",
+   "sha256": "284c1605c147abadb4a1a548ef34ea3190aca88ba54e7a7e7248200d9ac3a988"
   },
   {
    "id": "com.34306.nopagedots",
