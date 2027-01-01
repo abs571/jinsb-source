@@ -90,12 +90,12 @@
   {
    "id": "com.yangjiii.island",
    "name": "Notisland · 通知岛",
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": "YangJiiii",
-   "description": "通知显示在灵动岛里，用灵动岛自己的元素画出来：左边是图片，右边是应用名，展开后显示标题和正文，点一下打开这条通知。本版基于 YangJiiii 原版 1.0：设置页全中文，新增配色方案一键配色（含动漫风、自定义），正文默认更亮。",
+   "description": "通知显示在灵动岛里，用灵动岛自己的元素画出来：左边是图片，右边是应用名，展开后显示标题和正文，点一下打开这条通知。本版基于 YangJiiii 原版 1.0：设置页全中文，新增配色方案一键配色（含动漫风、自定义、灵动岛原生风），正文默认更亮。",
    "section": "System",
-   "file": "packages/com.yangjiii.island-1.0.3.json",
-   "sha256": "90070d6cfc8ad0f35bcd341640cbc40e8af3fe26a00b4396e1430214f6587c12",
+   "file": "packages/com.yangjiii.island-1.0.4.json",
+   "sha256": "1c4098354c8932990d93e7b86500ba3e6132c233e784284cfc2c2c37703e43dd",
    "icon": "icons/com.yangjiii.island.png"
   }
  ],
