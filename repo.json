@@ -56,6 +56,17 @@
    "icon": "icons/com.34306.cleardock.png"
   },
   {
+   "id": "com.abs571.clippa",
+   "name": "Clippa · 贴图",
+   "version": "1.0.0",
+   "author": "Muse",
+   "description": "框选一块屏幕区域，松手就把它钉在屏幕上：拖动移动、双指捏合缩放、双击或点 × 关掉。mlgm Clippa 框选悬浮贴图的 JS 重写版——只有贴图这一部分，没有 OCR、翻译、截屏历史。点悬浮按钮开始框选。",
+   "section": "System",
+   "file": "packages/com.abs571.clippa-1.0.0.json",
+   "sha256": "e7206c8932b686e1b21b0f60e89a4bd49cdc55209f2d3e99d0ceca7158f07beb",
+   "icon": "icons/com.abs571.clippa.png"
+  },
+  {
    "id": "com.abs571.iconisland",
    "name": "IconIsland · 图标岛",
    "version": "1.0.0",
