@@ -67,14 +67,24 @@
    "icon": "icons/com.abs571.clippa.png"
   },
   {
+   "id": "com.abs571.fanhuadate",
+   "name": "繁华日期",
+   "version": "1.0.0",
+   "author": "Muse",
+   "description": "锁屏日期显示，照着截图做的：大时钟（小时红色，带秒）、第二行 月/日 星期 农历 距离春节天数、第三行 城市 天气 气温 ↓最低 ↑最高 电池。农历用纯 JS 表算（1900–2049），春节是 2027 年 2 月 6 日；天气走 open-meteo，不用 key。功率 iOS 取不到，不显示。",
+   "section": "Lock Screen",
+   "file": "packages/com.abs571.fanhuadate-1.0.0.json",
+   "sha256": "975ec15e0679b135fa779c534eae53ae0675a66d664723ee0721c34e627fd7c9"
+  },
+  {
    "id": "com.abs571.iconisland",
    "name": "IconIsland · 图标岛",
-   "version": "2.0.1",
+   "version": "2.0.2",
    "author": "Muse",
-   "description": "图标岛合并版：IconIsland 1.0.0 里面装进了 Notisland 1.0.5 的通知代码。三种模式：图标+文字（默认，紧凑是两个图标，展开是标题+正文）、仅图标（永不展开）、仅文字（原来的通知岛）。紧凑时左图是消息里的图片/表情、右图是发消息的人头像，没有就用应用图标；点一下打开这条通知。通知代码原作者 YangJiiii；合并由 Muse 完成。",
+   "description": "图标岛合并版：IconIsland 1.0.0 里面装进了 Notisland 1.0.5 的通知代码。三种模式：图标+文字（默认，紧凑是两个图标，展开是标题+正文）、仅图标（永不展开）、仅文字（原来的通知岛）。紧凑时左图是消息里的图片/表情、右图是发消息的人头像，没有就用应用图标；点一下打开这条通知。通知代码原作者 YangJiiii；合并由 Muse 完成。背景风格默认磨砂玻璃，也可选纯色、渐变、自定义图片；紧凑和展开共用。",
    "section": "System",
-   "file": "packages/com.abs571.iconisland-2.0.1.json",
-   "sha256": "61d6161011478241974008dd1f3c288a1639abaf5537eef6dab574b12ab08d0c",
+   "file": "packages/com.abs571.iconisland-2.0.2.json",
+   "sha256": "26db5fd719ec287f9296929b2c361e2c7b1e1c24227a2ebc86ca6f9cccedfa13",
    "icon": "icons/com.abs571.iconisland.png"
   },
   {
