@@ -12,7 +12,7 @@ https://abs571.github.io/jinsb-source
 https://abs571.github.io/jinsb-source/repo.json
 ```
 
-## 插件（7 个）
+## 插件（8 个）
 
 | 插件 | 作用 |
 | --- | --- |
@@ -23,5 +23,6 @@ https://abs571.github.io/jinsb-source/repo.json
 | LabelFade 1.0 | 淡化或隐藏主屏幕图标下的名字 |
 | Lunajin 0.2 | 锁屏三行小字时钟：日期、时间、电量（作者 Skylo） |
 | NoPageDots 1.0 | 隐藏主屏幕页面小圆点 |
+| AppData 1.1.1（JS 版） | 长按图标看应用数据：清缓存、清数据、改角标、管理容器（作者 ZYN，Fouad Raheb 原版的 JS 重写；2.3.0 上用这个，原生 AppData 只有 2.1.1 里有） |
 
 源文件用 jinsb 官方 `tools/make_source.py` 从 `source_template` 打包，`repo.json` 里每个包都带 SHA-256 校验。
