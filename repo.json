@@ -1,6 +1,6 @@
 {
  "name": "波的插件源",
- "description": "Atria Lite、BatteryBuddy、ClearDock、LabelFade、Lunajin、NoPageDots、Cask 3（微信）、AppData（JS 版）。",
+ "description": "Atria Lite、BatteryBuddy、ClearDock、LabelFade、Lunajin、NoPageDots、Cask 3（微信）、AppData（JS 版）、Notisland（通知岛，汉化美化版）。",
  "packages": [
   {
    "id": "com.nightvibes33.appdata",
@@ -86,6 +86,17 @@
    "file": "packages/com.34306.nopagedots-1.0.json",
    "sha256": "5dfa94902137ec46532fef7896af092316ed56e10a2e843054d1312bf4a4feec",
    "icon": "icons/com.34306.nopagedots.png"
+  },
+  {
+   "id": "com.yangjiii.island",
+   "name": "Notisland · 通知岛",
+   "version": "1.0.1",
+   "author": "YangJiiii",
+   "description": "通知显示在灵动岛里，用灵动岛自己的元素画出来：左边是图片，右边是应用名，展开后显示标题和正文，点一下打开这条通知。本版基于 YangJiiii 原版 1.0：设置页全中文，新增配色方案一键配色，正文默认更亮。",
+   "section": "System",
+   "file": "packages/com.yangjiii.island-1.0.1.json",
+   "sha256": "bb627ebc60bc61a530b5ccd8a455d735616afae45d0434957c0631929dd74173",
+   "icon": "icons/com.yangjiii.island.png"
   }
  ],
  "icon": "icon.png"
