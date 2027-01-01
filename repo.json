@@ -101,12 +101,12 @@
   {
    "id": "com.skylo.lunajin",
    "name": "Lunajin · 锁屏时钟",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "author": "Skylo",
    "description": "精简锁屏时钟：日期、时间和电池，三行显示。",
    "section": "Lock Screen",
-   "file": "packages/com.skylo.lunajin-0.2.1.json",
-   "sha256": "3bbd3aab4497408214b01d7b75bb1113505ce6facbc284768c25e6c41b492616"
+   "file": "packages/com.skylo.lunajin-0.2.2.json",
+   "sha256": "a1abbe8f4b9b2f158742eb9d40ea3665772cc2cd7116b6cb156a52d36928cc94"
   },
   {
    "id": "com.34306.nopagedots",
