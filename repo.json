@@ -74,7 +74,7 @@
    "description": "锁屏日期显示，照着截图做的：大时钟（小时红色，带秒）、第二行 月/日 星期 农历 距离春节天数、第三行 城市 天气 气温 ↓最低 ↑最高 电池。农历用纯 JS 表算（1900–2049），春节是 2027 年 2 月 6 日；天气走 open-meteo，不用 key。功率 iOS 取不到，不显示。",
    "section": "Lock Screen",
    "file": "packages/com.abs571.fanhuadate-1.0.0.json",
-   "sha256": "975ec15e0679b135fa779c534eae53ae0675a66d664723ee0721c34e627fd7c9"
+   "sha256": "7f7c9cf392c4d2a0358ca6d156e48bbddc981ed25b712e6f5e6b65759cc2253b"
   },
   {
    "id": "com.abs571.iconisland",
