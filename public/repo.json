@@ -1,0 +1,289 @@
+{
+ "name": "波的插件源",
+ "description": "Atria Lite、BatteryBuddy、ClearDock、LabelFade、Lunajin、NoPageDots、Cask 3（微信）、AppData（JS 版）、Notisland（通知岛，汉化美化版）。",
+ "packages": [
+  {
+   "id": "com.nightvibes33.appdata",
+   "name": "AppData",
+   "version": "1.1.1",
+   "author": "ZYN",
+   "description": "iOS 27 Liquid Glass edition of Fouad Raheb's AppData — floating UIGlassEffect sheet (no blur) with Manage actions (Update Badge, Clear Caches, Clear App Data, Reset Permissions, Offload App), More Info (versions, URL schemes, entitlements), Containers, and App Groups.",
+   "section": "Utilities",
+   "file": "packages/com.nightvibes33.appdata-1.1.1.json",
+   "sha256": "ad09416fa110e4ca778763a5d2206e3ebfeee86724d73b7c5a127c6216eba607",
+   "icon": "icons/com.nightvibes33.appdata.png"
+  },
+  {
+   "id": "com.skylo.atrialite",
+   "name": "Atria Lite",
+   "version": "0.4",
+   "author": "Skylo",
+   "description": "Home Screen layout without the lag: columns, rows, icon size, margins, dock, labels and a greeting with the weather. Inspired by Atria by ren7995.",
+   "section": "Home Screen",
+   "file": "packages/com.skylo.atrialite-0.4.json",
+   "sha256": "51c13af268a32c3846c34c26ed82a9dc0790e398c026ff79844db1f0c809ff58"
+  },
+  {
+   "id": "com.jxyytf.axon27",
+   "name": "Axon27 · 通知行",
+   "version": "1.0.1",
+   "author": "jxyytf",
+   "description": "时钟下方一排通知应用图标，点一个只看它发来的通知，再点一次看全部。灵感来自 Nepeta 的 Axon。",
+   "section": "Lock Screen",
+   "file": "packages/com.jxyytf.axon27-1.0.1.json",
+   "sha256": "7b9bfe2282c80e16abbc853efb44f988061bba15707c462ec7d5afc854915a20",
+   "icon": "icons/com.jxyytf.axon27.png"
+  },
+  {
+   "id": "com.jxyytf.barmoji",
+   "name": "Barmoji Reborn · 表情栏",
+   "version": "1.0.1",
+   "author": "jxyytf",
+   "description": "键盘下方空处出现一行表情，点一下就打出来。需要较新版 jinsb，并打开“Stay without jinsb”。",
+   "section": "Keyboard",
+   "file": "packages/com.jxyytf.barmoji-1.0.1.json",
+   "sha256": "182cdb5d831ff0ad7fd1c231d4b339a062670fdc3a681c6bccdb5a6879a7bab5",
+   "icon": "icons/com.jxyytf.barmoji.png"
+  },
+  {
+   "id": "com.skylo.batterybuddy",
+   "name": "BatteryBuddy",
+   "version": "0.2",
+   "author": "Alexandra (Traurige), Neil Sardesai; port: Skylo",
+   "description": "Battery indicator, but cute: a face in the battery that is happy, neutral or sad, and a plug while it charges.",
+   "section": "Status Bar",
+   "file": "packages/com.skylo.batterybuddy-0.2.json",
+   "sha256": "19adf1dad8a5fa20ef598cea81ce5ff83c1a67a808560336bd75793eb3d598ac"
+  },
+  {
+   "id": "com.jxyytf.carriername",
+   "name": "Carrier Name · 运营商名字",
+   "version": "1.0.1",
+   "author": "jxyytf",
+   "description": "在 iOS 显示运营商名字的地方写你自己的文字：锁屏和控制中心。",
+   "section": "Status Bar",
+   "file": "packages/com.jxyytf.carriername-1.0.1.json",
+   "sha256": "17fc1957140a7cf9350e0e6878194ea0a7ccaedd5de3eb1bf5cb4067fe49578e",
+   "icon": "icons/com.jxyytf.carriername.png"
+  },
+  {
+   "id": "com.mrp0tat00.cask3.wechat",
+   "name": "Cask 3 (WeChat)",
+   "version": "1.3",
+   "author": "Mr-P0tat00",
+   "description": "120Hz Core Animation scrolling transitions in WeChat (9 animation styles). Adapted from Cask 3 by Mr-P0tat00.",
+   "section": "Cask 3 (Apps)",
+   "app": "com.tencent.xin",
+   "file": "packages/com.mrp0tat00.cask3.wechat-1.3.json",
+   "sha256": "c827db9c5e5d7ee76ce56b28a9d6da65f49cd94b15636cb1b7dd07d83a8497cb"
+  },
+  {
+   "id": "com.34306.cleardock",
+   "name": "ClearDock",
+   "version": "1.0",
+   "author": "34306",
+   "description": "Removes the glass behind the floating dock (iPhone Duo, iPad), so the icons stand on the wallpaper.",
+   "section": "Dock",
+   "file": "packages/com.34306.cleardock-1.0.json",
+   "sha256": "ef4fb1bab0fc7f9fdd0ba301177c7f56fbb8814021b0f9eed0bb8ac6822cb03d",
+   "icon": "icons/com.34306.cleardock.png"
+  },
+  {
+   "id": "com.abs571.clippa",
+   "name": "Clippa · 贴图",
+   "version": "1.0.0",
+   "author": "Muse",
+   "description": "框选一块屏幕区域，松手就把它钉在屏幕上：拖动移动、双指捏合缩放、双击或点 × 关掉。mlgm Clippa 框选悬浮贴图的 JS 重写版——只有贴图这一部分，没有 OCR、翻译、截屏历史。点悬浮按钮开始框选。",
+   "section": "System",
+   "file": "packages/com.abs571.clippa-1.0.0.json",
+   "sha256": "e7206c8932b686e1b21b0f60e89a4bd49cdc55209f2d3e99d0ceca7158f07beb",
+   "icon": "icons/com.abs571.clippa.png"
+  },
+  {
+   "id": "com.jxyytf.edgeglow",
+   "name": "Edge Glow · 边缘光晕",
+   "version": "1.1.1",
+   "author": "jxyytf",
+   "description": "有通知、充电、电量低或新歌时，光沿着屏幕边缘跑一圈。",
+   "section": "System",
+   "file": "packages/com.jxyytf.edgeglow-1.1.1.json",
+   "sha256": "0f7f540fa5d9936693cfb6aa0acb72a2029e49525e1cd5b8295ffcc7374073fe",
+   "icon": "icons/com.jxyytf.edgeglow.png"
+  },
+  {
+   "id": "com.abs571.fanhuadate",
+   "name": "繁华日期",
+   "version": "2.0.5",
+   "author": "Muse",
+   "description": "锁屏三行：大时钟（小时红色，带秒）、月/日 星期 农历 距离春节天数、城市 天气 气温 ↓最低 ↑最高 电池。",
+   "section": "Lock Screen",
+   "file": "packages/com.abs571.fanhuadate-2.0.5.json",
+   "sha256": "f743389dc213da6963370be440458942bdb4dd8aa40b12120b9c367bd1d0249a"
+  },
+  {
+   "id": "com.jxyytf.iconchanger",
+   "name": "Icon Changer · 换图标",
+   "version": "1.0.1",
+   "author": "jxyytf",
+   "description": "拿任意照片当 App 图标：长按一个 App，点“换图标”再选一张。不用填包名，点一下就能换回原图标。",
+   "section": "Home Screen",
+   "file": "packages/com.jxyytf.iconchanger-1.0.1.json",
+   "sha256": "93724a92a4b428aec51439aed758257e4a9ff6f0ebddabc6f17bbfd366e0d85b",
+   "icon": "icons/com.jxyytf.iconchanger.png"
+  },
+  {
+   "id": "com.abs571.iconisland",
+   "name": "IconIsland · 图标岛",
+   "version": "2.0.2",
+   "author": "Muse",
+   "description": "图标岛合并版：IconIsland 1.0.0 里面装进了 Notisland 1.0.5 的通知代码。三种模式：图标+文字（默认，紧凑是两个图标，展开是标题+正文）、仅图标（永不展开）、仅文字（原来的通知岛）。紧凑时左图是消息里的图片/表情、右图是发消息的人头像，没有就用应用图标；点一下打开这条通知。通知代码原作者 YangJiiii；合并由 Muse 完成。背景风格默认磨砂玻璃，也可选纯色、渐变、自定义图片；紧凑和展开共用。",
+   "section": "System",
+   "file": "packages/com.abs571.iconisland-2.0.2.json",
+   "sha256": "26db5fd719ec287f9296929b2c361e2c7b1e1c24227a2ebc86ca6f9cccedfa13",
+   "icon": "icons/com.abs571.iconisland.png"
+  },
+  {
+   "id": "com.34306.labelfade",
+   "name": "LabelFade",
+   "version": "1.0",
+   "author": "34306",
+   "description": "Fades the names under the home screen icons, down to hidden.",
+   "section": "Home Screen",
+   "file": "packages/com.34306.labelfade-1.0.json",
+   "sha256": "ff2df22d933bb92fa9fa4644ffdf56953b72816ee51323dc6f6b62868ebefce1",
+   "icon": "icons/com.34306.labelfade.png"
+  },
+  {
+   "id": "com.jxyytf.lagoon",
+   "name": "Lagoon · 岛屿通知",
+   "version": "1.1.1",
+   "author": "jxyytf",
+   "description": "通知从灵动岛里长出来，液态玻璃配应用的颜色。点一下读全文。",
+   "section": "System",
+   "file": "packages/com.jxyytf.lagoon-1.1.1.json",
+   "sha256": "d22f213f6a683fd51fec612f912706e5d0047a9e14766866586b0ef6790844b8",
+   "icon": "icons/com.jxyytf.lagoon.png"
+  },
+  {
+   "id": "com.jxyytf.lastlook",
+   "name": "LastLook Reborn · 黑屏时钟",
+   "version": "1.0.1",
+   "author": "jxyytf",
+   "description": "锁上 iPhone 后屏幕变黑，只显示时间和有未读消息的应用。显示几秒，或者一直显示。",
+   "section": "Lock Screen",
+   "file": "packages/com.jxyytf.lastlook-1.0.1.json",
+   "sha256": "8c0e808be38130e431c719503cbede9f7536d33b3504bd110a6bd293296fce06",
+   "icon": "icons/com.jxyytf.lastlook.png"
+  },
+  {
+   "id": "com.jxyytf.locationtoggle",
+   "name": "Location Toggle · 定位开关",
+   "version": "1.0.1",
+   "author": "jxyytf",
+   "description": "在控制中心点一下，就能开、关定位服务。",
+   "section": "Control Center",
+   "file": "packages/com.jxyytf.locationtoggle-1.0.1.json",
+   "sha256": "bb448ae1902c9014dcd739373b5c30d2590d4300aa75dd2abf13012a07304987",
+   "icon": "icons/com.jxyytf.locationtoggle.png"
+  },
+  {
+   "id": "com.34306.lockhtml",
+   "name": "LockHTML Reborn · 锁屏网页",
+   "version": "1.3.1",
+   "author": "jxyytf",
+   "description": "锁屏后面放一个实时网页或动画 HTML。用内置动画，或者指向任意网址（自己托管的页面、着色器、CodePen）。显示在壁纸上面、时钟和通知下面。",
+   "section": "Lock Screen",
+   "file": "packages/com.34306.lockhtml-1.3.1.json",
+   "sha256": "08749b08d3565124c2881e46d10c163518b13ba27718bb7a430f936c9b40e954",
+   "icon": "icons/com.34306.lockhtml.png"
+  },
+  {
+   "id": "com.abs571.lockstyle",
+   "name": "LockStyle · 锁屏美化",
+   "version": "1.0.0",
+   "author": "abs571",
+   "description": "锁屏美化：超大半透明时间、日期文字、春节倒计时或自定义行。时间颜色、字号、字重、对齐、位置都可调，纯本机运行。",
+   "section": "Lock Screen",
+   "file": "packages/com.abs571.lockstyle-1.0.0.json",
+   "sha256": "46c9981e2e35d3a7ad5d1022f490d9eadbf517d196150b0bd9d6a8560efad70d",
+   "icon": "icons/com.abs571.lockstyle.png"
+  },
+  {
+   "id": "com.skylo.lunajin",
+   "name": "Lunajin · 锁屏时钟",
+   "version": "0.3.2",
+   "author": "Skylo",
+   "description": "精简锁屏时钟：日期、时间和天气，三行显示，天气自动跟随当前位置。",
+   "section": "Lock Screen",
+   "file": "packages/com.skylo.lunajin-0.3.2.json",
+   "sha256": "4f7ad475ecf4628aeca1894e8a08c45522164833708c80616c6a33d53bc3f496"
+  },
+  {
+   "id": "com.34306.nopagedots",
+   "name": "NoPageDots",
+   "version": "1.0",
+   "author": "34306",
+   "description": "Hides the page dots of the home screen.",
+   "section": "Home Screen",
+   "file": "packages/com.34306.nopagedots-1.0.json",
+   "sha256": "5dfa94902137ec46532fef7896af092316ed56e10a2e843054d1312bf4a4feec",
+   "icon": "icons/com.34306.nopagedots.png"
+  },
+  {
+   "id": "com.jxyytf.shortlook",
+   "name": "ShortLook Reborn · 通知亮屏",
+   "version": "1.2.1",
+   "author": "jxyytf",
+   "description": "通知像 Apple Watch 那样点亮锁屏：大图标或发件人照片、名称，还有应用颜色的光晕。",
+   "section": "Lock Screen",
+   "file": "packages/com.jxyytf.shortlook-1.2.1.json",
+   "sha256": "d1fff50b195477d85b3a71e9187a6279114c68e4c1fe8a270f4deb1517b1a89b",
+   "icon": "icons/com.jxyytf.shortlook.png"
+  },
+  {
+   "id": "com.jxyytf.slidetounlock",
+   "name": "Slide to Unlock · 滑动解锁",
+   "version": "1.1.1",
+   "author": "jxyytf",
+   "description": "经典滑动解锁回到了锁屏：玻璃、原版外观或仅文字，文字和颜色都可自定义。",
+   "section": "Lock Screen",
+   "file": "packages/com.jxyytf.slidetounlock-1.1.1.json",
+   "sha256": "584cc6d766c3a1d060880da0e4f5cedb43419a555efd5acd9aa6d92e4975d681",
+   "icon": "icons/com.jxyytf.slidetounlock.png"
+  },
+  {
+   "id": "com.34306.videolockscreen",
+   "name": "VideoLockscreen · 视频锁屏",
+   "version": "1.8.1",
+   "author": "jxyytf",
+   "description": "锁屏后面循环播放一段视频。把视频存为 lockscreen.mov 或 lockscreen.mp4，放在“文件”里的 jinsb 文件夹中。",
+   "section": "Lock Screen",
+   "file": "packages/com.34306.videolockscreen-1.8.1.json",
+   "sha256": "2678fb3aabedbcee6a9d6e4eae095c84b02292f01b61adc9ab384488106f9fc2",
+   "icon": "icons/com.34306.videolockscreen.png"
+  },
+  {
+   "id": "com.jxyytf.volumebar",
+   "name": "Volume Bar · 音量条",
+   "version": "1.0.1",
+   "author": "jxyytf",
+   "description": "iOS 音量条换成你自己的颜色、形状和位置，照样能拖。",
+   "section": "System",
+   "file": "packages/com.jxyytf.volumebar-1.0.1.json",
+   "sha256": "1c729037dc2555218b2f1d58f3ce5f4a77e5facd1c56707d86a510bc393d81ba",
+   "icon": "icons/com.jxyytf.volumebar.png"
+  },
+  {
+   "id": "com.jxyytf.zeppelin",
+   "name": "Zeppelin Reborn · 状态栏文字",
+   "version": "1.2.1",
+   "author": "jxyytf",
+   "description": "在时钟旁边放你自己的文字或表情，状态栏渐变色，信号格换成爱心、星星或圆点。",
+   "section": "System",
+   "file": "packages/com.jxyytf.zeppelin-1.2.1.json",
+   "sha256": "5309b6bb7db50145e866bbadd46249401fa34f6b157dee937842a3317630947f",
+   "icon": "icons/com.jxyytf.zeppelin.png"
+  }
+ ],
+ "icon": "icon.png"
+}
