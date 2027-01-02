@@ -99,6 +99,17 @@
    "icon": "icons/com.34306.labelfade.png"
   },
   {
+   "id": "com.abs571.lockstyle",
+   "name": "LockStyle · 锁屏美化",
+   "version": "1.0.0",
+   "author": "abs571",
+   "description": "锁屏美化：超大半透明时间、日期文字、春节倒计时或自定义行。时间颜色、字号、字重、对齐、位置都可调，纯本机运行。",
+   "section": "Lock Screen",
+   "file": "packages/com.abs571.lockstyle-1.0.0.json",
+   "sha256": "46c9981e2e35d3a7ad5d1022f490d9eadbf517d196150b0bd9d6a8560efad70d",
+   "icon": "icons/com.abs571.lockstyle.png"
+  },
+  {
    "id": "com.skylo.lunajin",
    "name": "Lunajin · 锁屏时钟",
    "version": "0.3.2",
