@@ -113,12 +113,12 @@
   {
    "id": "com.abs571.fanhuadate",
    "name": "繁华日期",
-   "version": "2.0.5",
+   "version": "2.0.6",
    "author": "Muse",
    "description": "锁屏三行：大时钟（小时红色，带秒）、月/日 星期 农历 距离春节天数、城市 天气 气温 ↓最低 ↑最高 电池。",
    "section": "Lock Screen",
-   "file": "packages/com.abs571.fanhuadate-2.0.5.json",
-   "sha256": "f743389dc213da6963370be440458942bdb4dd8aa40b12120b9c367bd1d0249a"
+   "file": "packages/com.abs571.fanhuadate-2.0.6.json",
+   "sha256": "06041d2541ea34377a25f04c7eb04dd89ec162894135ffc25f28b4cf1532e8a3"
   },
   {
    "id": "com.jxyytf.iconchanger",
